@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1520" width="1200" height="1520" role="img" aria-labelledby="title desc">
+  <title id="title">Sử dụng AI có trách nhiệm trong học thuật – Hỗ trợ tư duy, không thay thế tư duy</title>
+  <desc id="desc">Infographic theo phong cách Editorial Minimalist gồm ba vùng ranh giới sử dụng AI, sáu nguyên tắc cá nhân, checklist 30 giây và đối chiếu định hướng từ ĐHQGHN, VNU-USSH (AILFS 1.0) và UNESCO (2023).</desc>
+  <defs>
+    <style>
+      .bg { fill: #F7F5F0; }
+      .panel { fill: #EFECE4; }
+      .card { fill: #FBF9F5; stroke: #1F1F1C; stroke-opacity: 0.16; stroke-width: 1; }
+      .ink { fill: #1F1F1C; }
+      .olive { fill: #2F4538; }
+      .muted { fill: #5C5A54; }
+      .serif { font-family: "Times New Roman", "Noto Serif", "Liberation Serif", "DejaVu Serif", serif; }
+      .sans { font-family: "Segoe UI", "Noto Sans", "Liberation Sans", Arial, sans-serif; }
+      .rule { stroke: #1F1F1C; stroke-opacity: 0.2; stroke-width: 1; }
+      .rule-strong { stroke: #1F1F1C; stroke-width: 1.5; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="1520" class="bg" />
+  <rect x="44" y="44" width="1112" height="1432" fill="none" stroke="#1F1F1C" stroke-opacity="0.14" stroke-width="1" />
+
+  <!-- Header -->
+  <text x="84" y="102" class="sans olive" font-size="13" font-weight="600" letter-spacing="2.4">BÀI 6 · INFOGRAPHIC</text>
+  <text x="1116" y="102" text-anchor="end" class="sans muted" font-size="12" letter-spacing="1.2">A JOURNEY OF LEARNING</text>
+  <line x1="84" y1="120" x2="1116" y2="120" class="rule-strong" />
+
+  <text x="84" y="196" class="serif ink" font-size="52" font-weight="600">Sử dụng AI có trách nhiệm</text>
+  <text x="84" y="256" class="serif ink" font-size="52" font-weight="600">trong học thuật</text>
+  <text x="84" y="308" class="serif olive" font-size="28" font-style="italic">“Hỗ trợ tư duy, không thay thế tư duy”</text>
+  <text x="84" y="346" class="sans muted" font-size="15">Khung tham khảo đối chiếu VNU / VNU-USSH (AILFS 1.0) · UNESCO (2023) và 6 nguyên tắc cá nhân (nhân vật Hoàng Anh).</text>
+  <line x1="84" y1="376" x2="1116" y2="376" class="rule" />
+
+  <!-- Block 1: 3 Boundary Zones -->
+  <text x="84" y="420" class="sans olive" font-size="13" font-weight="600" letter-spacing="2">01 · BA VÙNG RANH GIỚI SỬ DỤNG AI</text>
+
+  <!-- Green zone -->
+  <rect x="84" y="444" width="328" height="214" fill="#E8EEEA" stroke="#2F4538" stroke-opacity="0.35" stroke-width="1" />
+  <rect x="84" y="444" width="328" height="6" fill="#2F4538" />
+  <text x="108" y="484" class="sans olive" font-size="12" font-weight="600" letter-spacing="1.6">ĐƯỢC DÙNG</text>
+  <text x="108" y="524" class="serif ink" font-size="30" font-weight="600">Vùng Xanh</text>
+  <text x="108" y="560" class="sans ink" font-size="15">• Gợi ý hướng tiếp cận đề tài</text>
+  <text x="108" y="588" class="sans ink" font-size="15">• Lên dàn ý nháp để tự viết lại</text>
+  <text x="108" y="616" class="sans ink" font-size="15">• Soát chính tả, cấu trúc diễn đạt</text>
+
+  <!-- Yellow zone -->
+  <rect x="436" y="444" width="328" height="214" fill="#F4EFE0" stroke="#9A7B2C" stroke-opacity="0.4" stroke-width="1" />
+  <rect x="436" y="444" width="328" height="6" fill="#9A7B2C" />
+  <text x="460" y="484" class="sans" fill="#7D621E" font-size="12" font-weight="600" letter-spacing="1.6">DÙNG CÓ KIỂM CHỨNG</text>
+  <text x="460" y="524" class="serif ink" font-size="30" font-weight="600">Vùng Vàng</text>
+  <text x="460" y="560" class="sans ink" font-size="15">• Tóm tắt tài liệu đã có nguồn gốc</text>
+  <text x="460" y="588" class="sans ink" font-size="15">• Đối chiếu chéo tên, năm, số liệu</text>
+  <text x="460" y="616" class="sans ink" font-size="15">• Khai báo công cụ &amp; phạm vi hỗ trợ</text>
+
+  <!-- Red zone -->
+  <rect x="788" y="444" width="328" height="214" fill="#F5EAE8" stroke="#8B2F2A" stroke-opacity="0.35" stroke-width="1" />
+  <rect x="788" y="444" width="328" height="6" fill="#8B2F2A" />
+  <text x="812" y="484" class="sans" fill="#8B2F2A" font-size="12" font-weight="600" letter-spacing="1.6">KHÔNG CHẤP NHẬN</text>
+  <text x="812" y="524" class="serif ink" font-size="30" font-weight="600">Vùng Đỏ</text>
+  <text x="812" y="560" class="sans ink" font-size="15">• Nộp nguyên bản đầu ra của AI</text>
+  <text x="812" y="588" class="sans ink" font-size="15">• Dùng trích dẫn/DOI AI tự bịa</text>
+  <text x="812" y="616" class="sans ink" font-size="15">• Nhập dữ liệu cá nhân nhạy cảm</text>
+
+  <!-- Block 2: 6 Principles -->
+  <text x="84" y="714" class="sans olive" font-size="13" font-weight="600" letter-spacing="2">02 · SÁU NGUYÊN TẮC CÁ NHÂN</text>
+
+  <!-- Row 1 -->
+  <rect x="84" y="738" width="328" height="162" class="card" />
+  <text x="108" y="778" class="serif olive" font-size="30" font-style="italic">01</text>
+  <text x="108" y="810" class="sans ink" font-size="16" font-weight="600">Giữ chủ quyền tư duy</text>
+  <text x="108" y="838" class="sans muted" font-size="14">Không giao toàn bộ lập luận cốt lõi</text>
+  <text x="108" y="860" class="sans muted" font-size="14">hay kết luận nghiên cứu cho AI.</text>
+
+  <rect x="436" y="738" width="328" height="162" class="card" />
+  <text x="460" y="778" class="serif olive" font-size="30" font-style="italic">02</text>
+  <text x="460" y="810" class="sans ink" font-size="16" font-weight="600">Minh bạch nguồn hỗ trợ</text>
+  <text x="460" y="838" class="sans muted" font-size="14">Ghi rõ tên công cụ, phạm vi dùng</text>
+  <text x="460" y="860" class="sans muted" font-size="14">và phần chỉnh sửa của bản thân.</text>
+
+  <rect x="788" y="738" width="328" height="162" class="card" />
+  <text x="812" y="778" class="serif olive" font-size="30" font-style="italic">03</text>
+  <text x="812" y="810" class="sans ink" font-size="16" font-weight="600">Kiểm chứng chống ảo giác</text>
+  <text x="812" y="838" class="sans muted" font-size="14">Đối chiếu tác giả, số liệu, trích dẫn</text>
+  <text x="812" y="860" class="sans muted" font-size="14">với nguồn gốc học thuật trước khi nộp.</text>
+
+  <!-- Row 2 -->
+  <rect x="84" y="922" width="328" height="162" class="card" />
+  <text x="108" y="962" class="serif olive" font-size="30" font-style="italic">04</text>
+  <text x="108" y="994" class="sans ink" font-size="16" font-weight="600">Bảo vệ quyền riêng tư</text>
+  <text x="108" y="1022" class="sans muted" font-size="14">Không tải dữ liệu chưa công bố,</text>
+  <text x="108" y="1044" class="sans muted" font-size="14">thông tin cá nhân của người khác lên AI.</text>
+
+  <rect x="436" y="922" width="328" height="162" class="card" />
+  <text x="460" y="962" class="serif olive" font-size="30" font-style="italic">05</text>
+  <text x="460" y="994" class="sans ink" font-size="16" font-weight="600">Hiệu chỉnh thiên lệch bối cảnh</text>
+  <text x="460" y="1022" class="sans muted" font-size="14">Bổ sung tư liệu, quy định và thực tiễn</text>
+  <text x="460" y="1044" class="sans muted" font-size="14">Việt Nam để cân bằng góc nhìn.</text>
+
+  <rect x="788" y="922" width="328" height="162" class="card" />
+  <text x="812" y="962" class="serif olive" font-size="30" font-style="italic">06</text>
+  <text x="812" y="994" class="sans ink" font-size="16" font-weight="600">Rèn năng lực không lệ thuộc</text>
+  <text x="812" y="1022" class="sans muted" font-size="14">Duy trì thói quen đọc gốc, tự viết</text>
+  <text x="812" y="1044" class="sans muted" font-size="14">và tự phản biện độc lập với AI.</text>
+
+  <!-- Block 3: Checklist + Policy anchor -->
+  <rect x="84" y="1124" width="600" height="236" class="panel" />
+  <text x="112" y="1164" class="sans olive" font-size="13" font-weight="600" letter-spacing="1.8">03 · CHECKLIST 30 GIÂY TRƯỚC KHI NỘP</text>
+  <g transform="translate(112, 1188)">
+    <rect x="0" y="0" width="14" height="14" fill="none" stroke="#1F1F1C" stroke-opacity="0.6" stroke-width="1.2" />
+    <text x="26" y="12" class="sans ink" font-size="14">Luận điểm cuối cùng do tôi tự viết và chịu trách nhiệm?</text>
+
+    <rect x="0" y="32" width="14" height="14" fill="none" stroke="#1F1F1C" stroke-opacity="0.6" stroke-width="1.2" />
+    <text x="26" y="44" class="sans ink" font-size="14">Đã khai báo rõ công cụ AI và phạm vi hỗ trợ chưa?</text>
+
+    <rect x="0" y="64" width="14" height="14" fill="none" stroke="#1F1F1C" stroke-opacity="0.6" stroke-width="1.2" />
+    <text x="26" y="76" class="sans ink" font-size="14">Tác giả, năm, số liệu và DOI đã đối chiếu nguồn gốc?</text>
+
+    <rect x="0" y="96" width="14" height="14" fill="none" stroke="#1F1F1C" stroke-opacity="0.6" stroke-width="1.2" />
+    <text x="26" y="108" class="sans ink" font-size="14">Không nhập dữ liệu nhạy cảm hay chưa được phép chia sẻ?</text>
+
+    <rect x="0" y="128" width="14" height="14" fill="none" stroke="#1F1F1C" stroke-opacity="0.6" stroke-width="1.2" />
+    <text x="26" y="140" class="sans ink" font-size="14">Đã kiểm tra ví dụ và bối cảnh văn hóa Việt Nam?</text>
+  </g>
+
+  <rect x="708" y="1124" width="408" height="236" class="card" />
+  <text x="736" y="1164" class="sans olive" font-size="13" font-weight="600" letter-spacing="1.6">ĐỐI CHIẾU KHUNG &amp; HƯỚNG DẪN</text>
+  <text x="736" y="1202" class="sans ink" font-size="14" font-weight="600">ĐHQGHN · VNU1001 &amp; VNU-USSH</text>
+  <text x="736" y="1224" class="sans muted" font-size="13">Khung năng lực AI (AILFS 1.0, 2025): đề cao</text>
+  <text x="736" y="1244" class="sans muted" font-size="13">tư duy phản biện, đạo đức số và làm chủ công nghệ.</text>
+
+  <line x1="736" y1="1264" x2="1088" y2="1264" class="rule" />
+  <text x="736" y="1290" class="sans ink" font-size="14" font-weight="600">UNESCO (2023) · Guidance for GenAI</text>
+  <text x="736" y="1312" class="sans muted" font-size="13">Bảo vệ quyền chủ thể con người, dữ liệu riêng tư,</text>
+  <text x="736" y="1332" class="sans muted" font-size="13">đa dạng văn hóa — DOI: 10.54675/EWZM9535.</text>
+
+  <!-- Footer attribution -->
+  <line x1="84" y1="1396" x2="1116" y2="1396" class="rule" />
+  <text x="84" y="1430" class="sans muted" font-size="13" font-style="italic">A Journey of Learning · Nhân vật tình huống: Hoàng Anh</text>
+  <text x="1116" y="1430" text-anchor="end" class="sans muted" font-size="12.5">vnu.edu.vn · ussh.vnu.edu.vn · doi.org/10.54675/EWZM9535</text>
+</svg>
